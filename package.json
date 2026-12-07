@@ -1,0 +1,47 @@
+{
+  "name": "@seelume/cli",
+  "version": "0.4.1",
+  "description": "SeeLume 命令行工具——让 AI Agent 直接在画布上创作",
+  "bin": {
+    "seelume": "dist/index.js"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run",
+    "dev": "node --experimental-strip-types src/index.ts",
+    "prepublishOnly": "npm run typecheck && npm test && npm run build",
+    "prepare": "npm run build"
+  },
+  "keywords": [
+    "ai",
+    "agent",
+    "cli",
+    "image-generation",
+    "video-generation"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.9"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "homepage": "https://seelume.soulspacex.com/cli",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SeeLume/cli.git"
+  },
+  "bugs": {
+    "url": "https://github.com/SeeLume/cli/issues"
+  }
+}
