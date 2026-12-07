@@ -57,7 +57,7 @@ export async function request<T>(
   }
 
   if (!parsed.success) {
-    return fail(parsed.message || `请求失败（${parsed.code}）`)
+    return fail(parsed.message?.replaceAll("ssx login", "seelume login").replaceAll("ssx model list", "seelume model list") || `请求失败（${parsed.code}）`)
   }
   return parsed.data
 }
