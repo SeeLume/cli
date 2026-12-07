@@ -1,6 +1,8 @@
-# @seelume/cli
+# SeeLume CLI
 
 让 AI Agent 直接在 SeeLume 的画布上创作：建节点、连线、生成图片和视频，产物自动落回画布。
+
+需要 Node.js 18+ 和 Git。通过 GitHub 安装：
 
 ```bash
 npx github:SeeLume/cli login
@@ -72,3 +74,7 @@ seelume node list                              # 每个节点的状态、模型�
 订阅卡、会员、无限模式用户。成员（子）账号不支持。会员过期后凭据即失效，续费后同一把凭据自动恢复，不用重新授权。
 
 同一客户端重新授权会替换该客户端的旧凭据；不同客户端互不影响，一个账号最多保留 5 把有效凭据。
+
+## 从旧版切换
+
+SeeLume 使用独立的 `seelume` 命令、`SEELUME_*` 环境变量和 `.seelume` 目录。原 SoulSpacex 的 `ssx`、凭据与画布绑定不会自动迁入；请运行 `seelume login` 授权，并用 `seelume workflow use <画布id>` 绑定 SeeLume 的画布。
