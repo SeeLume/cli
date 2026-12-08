@@ -61,7 +61,7 @@ seelume node list                              # 每个节点的状态、模型�
 | 变量 | 说明 |
 | --- | --- |
 | `SEELUME_API_KEY` | 直接给凭据。CI 与容器里没法交互登录，用它代替 `seelume login` |
-| `SEELUME_BASE_URL` | 服务地址，默认 `https://seelume.soulspacex.com` |
+| `SEELUME_BASE_URL` | 服务地址，默认 `https://seelumeai.com` |
 | `SEELUME_CONFIG_DIR` | 凭据目录，默认 `~/.seelume` |
 
 ## 本地状态
