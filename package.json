@@ -36,7 +36,7 @@
   "publishConfig": {
     "access": "public"
   },
-  "homepage": "https://seelume.soulspacex.com/cli",
+  "homepage": "https://seelumeai.com/cli",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/SeeLume/cli.git"
