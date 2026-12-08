@@ -54,8 +54,8 @@ describe('SeeLume 服务与凭据隔离', () => {
   it('默认请求和画布链接均指向 SeeLume，不沿用旧站配置', () => {
     vi.stubEnv('SEELUME_BASE_URL', undefined)
     vi.stubEnv('SOULSPACEX_BASE_URL', 'https://soulspacex.com')
-    expect(baseUrl()).toBe('https://seelume.soulspacex.com')
-    expect(canvasUrl(42)).toBe('https://seelume.soulspacex.com/editor/42')
+    expect(baseUrl()).toBe('https://seelumeai.com')
+    expect(canvasUrl(42)).toBe('https://seelumeai.com/editor/42')
   })
 
   it('覆盖服务地址时，画布链接跟随同一个地址', () => {
