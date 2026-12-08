@@ -16,7 +16,7 @@ const CREDENTIALS_FILE = join(CONFIG_DIR, 'credentials')
 const PROJECT_DIR = '.seelume'
 const PROJECT_FILE = 'workflow.json'
 
-export const DEFAULT_BASE_URL = 'https://seelume.soulspacex.com'
+export const DEFAULT_BASE_URL = 'https://seelumeai.com'
 
 export function baseUrl(): string {
   return (process.env.SEELUME_BASE_URL ?? DEFAULT_BASE_URL).replace(/\/+$/, '')
