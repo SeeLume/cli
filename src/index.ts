@@ -87,7 +87,7 @@ const HELP = `seelume — SeeLume 命令行工具
 
 环境变量
   SEELUME_API_KEY        直接给凭据，CI 与容器里用它代替 seelume login
-  SEELUME_BASE_URL       服务地址，默认 https://seelume.soulspacex.com
+  SEELUME_BASE_URL       服务地址，默认 https://seelumeai.com
 `
 
 async function main(): Promise<void> {
